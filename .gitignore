@@ -1,0 +1,15 @@
+node_modules
+.next
+dist
+.env*
+!.env.example
+*.tsbuildinfo
+*.log
+.dev.vars*
+.wrangler
+*.webm
+*.mp4
+!demo/walkthrough.mp4
+.openai/
+*.zip
+next-env.d.ts
