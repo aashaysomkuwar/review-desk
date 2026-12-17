@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS sessions (
+  id TEXT PRIMARY KEY,
+  revision INTEGER NOT NULL,
+  content TEXT NOT NULL,
+  expires_at BIGINT NOT NULL
+);
